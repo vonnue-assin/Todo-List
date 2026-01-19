@@ -1,0 +1,9 @@
+.upcoming-card {
+  display: flex;
+  flex-direction: row;
+  margin: 25px;
+}
+
+.upcoming-text {
+  font-weight: 500;
+}

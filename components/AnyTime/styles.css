@@ -1,0 +1,12 @@
+.anytime-text {
+  font-weight: 500;
+  font-family: sans-serif;
+  margin-left: 5px;
+}
+
+.anytime-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 25px;
+}

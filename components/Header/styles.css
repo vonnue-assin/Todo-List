@@ -1,0 +1,16 @@
+.todo-card {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+}
+
+.profile-image {
+  border-radius: 50px;
+  object-fit: cover;
+}
+
+.todo-app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 10px;
+}
